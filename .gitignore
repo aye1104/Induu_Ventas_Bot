@@ -1,0 +1,12 @@
+# Credenciales y datos sensibles — NO subir a GitHub
+.env
+credentials.json
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
